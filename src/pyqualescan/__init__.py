@@ -1,0 +1,1 @@
+"""Static Python quality analysis."""
